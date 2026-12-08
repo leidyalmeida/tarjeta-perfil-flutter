@@ -83,7 +83,7 @@ class TarjetaPerfilScreen extends StatelessWidget {
             ),
             const SizedBox(height: 12),
             const Text(
-              'Carlos E. Mendoza Ruiz',
+              'Leidy Almeida',
               textAlign: TextAlign.center,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
@@ -95,7 +95,7 @@ class TarjetaPerfilScreen extends StatelessWidget {
             ),
             const SizedBox(height: 4),
             const Text(
-              'Estudiante de Ingeniería en Software',
+              'Estudiante de Desarrollo de Software',
               textAlign: TextAlign.center,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
@@ -119,7 +119,7 @@ class TarjetaPerfilScreen extends StatelessWidget {
                     Icon(Icons.check_circle, size: 15, color: Color(0xFF4A5568)),
                     SizedBox(width: 6),
                     Text(
-                      '7mo Semestre - Activo',
+                      '5to Semestre - Activo',
                       style: TextStyle(
                         fontSize: 12,
                         fontWeight: FontWeight.w500,
@@ -134,7 +134,7 @@ class TarjetaPerfilScreen extends StatelessWidget {
             const Padding(
               padding: EdgeInsets.symmetric(horizontal: 6),
               child: Text(
-                'Apasionado por el desarrollo móvil con Flutter y la arquitectura de software. '
+                'Apasionada por el desarrollo móvil con Flutter y la arquitectura de software. '
                 'Monitor del laboratorio de programación y miembro del club de desarrollo móvil.',
                 textAlign: TextAlign.center,
                 maxLines: 4,
